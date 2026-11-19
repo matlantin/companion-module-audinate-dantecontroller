@@ -180,6 +180,7 @@ function createMockInstance(overrides: MockOverrides = {}): DanteInstance {
 		videoRxChannelsChoices: {},
 		videoTxChannelsChoices: {},
 		setVariableDefinitions: vi.fn(),
+		setPresetDefinitions: vi.fn(),
 		setVariableValues: vi.fn(),
 		checkFeedbacksById: vi.fn(),
 		checkAllFeedbacks: vi.fn(),
